@@ -40,7 +40,7 @@ python-discovery==1.6.1
     # via virtualenv
 pyyaml==6.0.4
     # via pre-commit
-ruff==0.17.3
+ruff==0.17.6
     # via -r requirements.dev.in
 virtualenv==21.14.13
     # via pre-commit
